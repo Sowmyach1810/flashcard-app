@@ -1,0 +1,49 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flashcard App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Flashcard App 📚</h1>
+        <p class="subtitle">Learn something new, one card at a time!</p>
+
+        <div class="progress">
+            <span id="progressText">Card 1 of 10</span>
+            <div class="progress-bar">
+                <div id="progressFill"></div>
+            </div>
+        </div>
+
+        <div class="flashcard" id="flashcard">
+            <div class="card-inner">
+                <div class="card-front">
+                    <span>QUESTION</span>
+                    <h2 id="question">Loading question...</h2>
+                    <p>Click the card to reveal the answer</p>
+                </div>
+
+                <div class="card-back">
+                    <span>ANSWER</span>
+                    <h2 id="answer">Loading answer...</h2>
+                    <p>Click to see the question again</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="navigation">
+            <button id="prevBtn">← Previous</button>
+            <button id="nextBtn">Next →</button>
+        </div>
+
+        <p class="hint">Tap the card to flip it!</p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
